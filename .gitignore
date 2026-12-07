@@ -1,0 +1,8 @@
+# Credenciais e arquivos locais
+.env
+*.env
+secrets.toml
+credentials*.json
+Credentials*.json
+.DS_Store
+Thumbs.db
