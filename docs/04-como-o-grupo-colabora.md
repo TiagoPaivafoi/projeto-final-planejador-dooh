@@ -65,8 +65,10 @@ No plano gratuito do GitHub dá para ter colaboradores sem limite, inclusive em 
 | Integrante | Usuário no GitHub | Convite aceito |
 |---|---|---|
 | Tiago | TiagoPaivafoi (dono) | – |
-| Flávio | flaviohussar86 | [ ] convite enviado em 07/12 |
+| Flávio | flaviohussar86 | [x] aceito em 07/12 |
 | Janaina | janainaamadeu23 | [ ] convite enviado em 07/12 |
 | Rosilene | roosesouza34-sketch | [ ] convite enviado em 07/12 |
+| Professora Yuri Komuta | yurikomuta | [ ] convite enviado em 07/12 |
+| Conta do curso SoulCode | soulcodebootcampmartech | [ ] convite enviado em 07/12 |
 
 Para aceitar, cada um entra com a própria conta em https://github.com/TiagoPaivafoi/projeto-final-planejador-dooh/invitations ou usa o link do e-mail do GitHub.
