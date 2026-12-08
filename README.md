@@ -1,6 +1,6 @@
 # Projeto final – Planejador de propostas DOOH com agente de IA
 
-Bootcamp **Martech e IA** (SoulCode / NEOOH) · **Grupo 2**: Flávio, Janaina, Tiago e Rosilene
+Bootcamp **Martech e IA** (SoulCode / NEOOH) · **Grupo 2**: Flávio, Janaína, Tiago e Rosilene
 Tema sorteado: **Tema 1 – Planejador de propostas DOOH** (área: venda de mídia; técnica principal: RAG + Skills)
 
 ## Em uma frase
