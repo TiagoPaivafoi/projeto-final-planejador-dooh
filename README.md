@@ -26,7 +26,7 @@ Exibidora de mídia exterior digital com telas em aeroportos, parques, metrô, t
 
 | Pasta / arquivo | Conteúdo |
 |---|---|
-| `docs/` – PDF "Checkpoint 1 – Planejador de Propostas DOOH" | **Versão oficial do Checkpoint 1** (entrega de 07/12), subida pela colega que fez |
+| `docs/` – PDF "Checkpoint 1 – Planejador de Propostas DOOH" | **Versão oficial do Checkpoint 1** (entrega de 07/12), enviada pelo Flávio |
 | `docs/01-checkpoint1-canvas-e-arquitetura.md` | Rascunho de apoio: canvas, fluxograma e regra de cálculo de impactos sugerida |
 | `docs/02-cronograma-e-entregas.md` | Datas do Módulo 5, entregáveis e checklist do grupo |
 | `docs/03-aulas-do-modulo-4-aplicadas.md` | O que cada aula do Módulo 4 traz para o nosso agente |
