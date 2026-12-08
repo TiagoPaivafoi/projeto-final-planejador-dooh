@@ -29,6 +29,7 @@ Exibidora de mídia exterior digital com telas em aeroportos, parques, metrô, t
 | `docs/01-checkpoint1-canvas-e-arquitetura.md` | Canvas do problema, fluxograma da arquitetura e lista de ferramentas e Skills (entrega de 07/12) |
 | `docs/02-cronograma-e-entregas.md` | Datas do Módulo 5, entregáveis e checklist do grupo |
 | `docs/03-aulas-do-modulo-4-aplicadas.md` | O que cada aula do Módulo 4 traz para o nosso agente |
+| `docs/04-como-o-grupo-colabora.md` | Colaboradores, como subir arquivos pelo site e rodízio de quem sobe cada entrega |
 | `n8n/` | Fluxos exportados do n8n (JSON) – a partir de 09/12 |
 | `dados/` | Inventário simulado de telas e briefings de teste |
 | `prompts/` | Prompt de sistema do agente – entrega de 08/12 |
