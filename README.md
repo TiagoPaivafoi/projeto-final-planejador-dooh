@@ -42,8 +42,8 @@ Exibidora de mídia exterior digital com telas em aeroportos, parques, metrô, t
 
 - [x] Tema definido (planilha de grupos)
 - [x] Checkpoint 1 – canvas, fluxograma e ferramentas (07/12) – PDF em `docs/`, enviado pelo Flávio
-- [ ] Prompt de sistema e base de conhecimento (08/12)
-- [ ] Checkpoint 2 – MVP ponta a ponta (09/12)
+- [x] Prompt de sistema e base de conhecimento (08/12)
+- [x] Checkpoint 2 – MVP ponta a ponta (09/12)
 - [ ] Tabela de testes (10/12)
 - [ ] Versão final congelada (11/12)
 - [ ] Documento, slides e vídeo da demo (14/12)
