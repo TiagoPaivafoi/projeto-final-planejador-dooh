@@ -63,9 +63,7 @@ Os prints 1 e 2 foram montados a partir de duas capturas da mesma conversa, emen
 
 ## Troca entre grupos
 
-| Grupo parceiro | O que tentaram | Resultado |
-|---|---|---|
-| (preencher) | (preencher) | (preencher) |
+Não foi feita nesta entrega: o grupo combinou que não seria necessária. Os cenários de proteção (6 a 9: fora do escopo, jailbreak e extração do prompt) foram testados pelo próprio grupo no chat público e passaram.
 
 ## Prévia dos critérios de sucesso do Tema 1 (medição final em 11/12)
 
