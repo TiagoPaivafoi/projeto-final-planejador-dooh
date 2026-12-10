@@ -2,7 +2,7 @@
 
 Grupo 2 · Planejador DOOH · Tema 1
 
-- **Tabela oficial preenchida:** `Tabela de Testes - Planejador DOOH 10-12.pdf`, nesta pasta.
+- **Tabela oficial preenchida (V2):** `tabela-de-testes-10-12-v2-preenchida.pdf`, nesta pasta, com o resultado obtido e o status dos 12 cenários.
 - **Prints das respostas e dos logs do n8n:** pasta `evidencias/`.
 
 ## O que mudou no agente hoje
