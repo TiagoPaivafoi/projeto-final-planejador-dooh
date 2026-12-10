@@ -31,12 +31,17 @@ Exibidora de mídia exterior digital com telas em aeroportos, parques, metrô, t
 | `docs/02-cronograma-e-entregas.md` | Datas do Módulo 5, entregáveis e checklist do grupo |
 | `docs/03-aulas-do-modulo-4-aplicadas.md` | O que cada aula do Módulo 4 traz para o nosso agente |
 | `docs/04-como-o-grupo-colabora.md` | Colaboradores, como subir arquivos pelo site e rodízio de quem sobe cada entrega |
-| `n8n/` | Fluxos exportados do n8n (JSON) – a partir de 09/12 |
-| `dados/` | Inventário simulado de telas e briefings de teste |
-| `prompts/` | Prompt de sistema do agente – entrega de 08/12 |
-| `testes/` | Tabela de testes (mínimo 10 cenários) – entrega de 10/12 |
+| `n8n/` | Fluxos exportados do n8n (JSON): o agente, a `calcular_plano` e a criação da planilha do plano – atualizados em 10/12 |
+| `dados/` | Inventário simulado de 50 telas, guia de ambientes e cases (RAG) e script das tabelas do Supabase |
+| `prompts/` | Prompt de sistema: v3 (08/12), v3.1 do MVP (09/12) e v3.2 (10/12, a versão em uso) |
+| `testes/` | Tabela de testes com 12 cenários, registro do dia de testes e prints – entrega de 10/12 |
 | `colab/` | Notebook que confere os cálculos |
 | `apresentacao/` | Roteiro dos 14 slides e link do vídeo da demo |
+
+## Links do projeto
+
+- Planilha do plano (propostas aprovadas): https://docs.google.com/spreadsheets/d/1pibbTzs2T6feFlP6BMdNz8r5DNSSmvmtKZha0JVbeTg/edit
+- Chat do agente (público, para testes): https://tiagopaiva93.app.n8n.cloud/webhook/838eaef8-b8b5-456d-b025-d2bbc25b3dfe/chat
 
 ## Status
 
@@ -44,7 +49,7 @@ Exibidora de mídia exterior digital com telas em aeroportos, parques, metrô, t
 - [x] Checkpoint 1 – canvas, fluxograma e ferramentas (07/12) – PDF em `docs/`, enviado pelo Flávio
 - [x] Prompt de sistema e base de conhecimento (08/12)
 - [x] Checkpoint 2 – MVP ponta a ponta (09/12)
-- [ ] Tabela de testes (10/12)
+- [x] Tabela de testes (10/12) – 12 cenários em `testes/`, enviado pela Rosilene
 - [ ] Versão final congelada (11/12)
 - [ ] Documento, slides e vídeo da demo (14/12)
 - [ ] Apresentação (16/12)
