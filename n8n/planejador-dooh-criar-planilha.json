@@ -1,0 +1,113 @@
+{
+  "name": "Planejador DOOH - Criar planilha de propostas",
+  "nodes": [
+    {
+      "id": "ee81269c-4b3e-45ae-8801-61b580ec73b2",
+      "name": "Criar planilha (rodar uma vez)",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "a0e836c6-8475-408a-a54c-7fec943b3a86",
+      "name": "Sticky Note c971ab0c",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -32,
+        -96
+      ],
+      "parameters": {
+        "content": "## Planilha do plano (já criada em 10/12)\nA planilha \"Planejador DOOH - Propostas aprovadas (Grupo 2)\" (aba Propostas) foi criada em 10/12 e recebeu o cabeçalho de 13 colunas por este fluxo. A ferramenta exportar_proposta_sheets do agente grava nela depois do APROVADO.\nNão precisa rodar de novo: só acrescentaria uma linha vazia.",
+        "color": 4,
+        "width": 880,
+        "height": 224
+      }
+    },
+    {
+      "id": "0d6974b5-ad53-48a6-9721-0c6994f99c85",
+      "name": "Colunas da planilha",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// Uma linha vazia com os nomes das colunas: o Append do Google Sheets escreve o cabeçalho na aba vazia.\nconst colunas = ['Data da aprovação','Anunciante','Resumo do briefing','Praças','Período (dias)','Verba (R$)','Telas e inserções/dia','Total de inserções','Impactos estimados','Custo total (R$)','CPM (R$)','Justificativa por circuito','Status'];\nconst linha = {};\nfor (const c of colunas) linha[c] = '';\nreturn [{ json: linha }];",
+        "language": "javaScript",
+        "mode": "runOnceForAllItems"
+      }
+    },
+    {
+      "id": "10bfe6a9-6109-4f88-8481-88ae2a0d47d1",
+      "name": "Escrever cabeçalho na aba Propostas",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        480,
+        0
+      ],
+      "parameters": {
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "matchingColumns": [],
+          "schema": [],
+          "value": {}
+        },
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "1pibbTzs2T6feFlP6BMdNz8r5DNSSmvmtKZha0JVbeTg"
+        },
+        "operation": "append",
+        "options": {},
+        "resource": "sheet",
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Propostas"
+        }
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "9vdZH1Nw5P1ry4Pf",
+          "name": "Google Sheets account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Criar planilha (rodar uma vez)": {
+      "main": [
+        [
+          {
+            "node": "Colunas da planilha",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Colunas da planilha": {
+      "main": [
+        [
+          {
+            "node": "Escrever cabeçalho na aba Propostas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "tags": []
+}
