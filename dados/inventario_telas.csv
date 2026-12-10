@@ -1,0 +1,51 @@
+codigo_tela,circuito,praca,local,formato_tela,duracao_spot_seg,fluxo_diario,perfil_publico,classe_predominante,preco_insercao,capacidade_insercoes_dia,taxa_atencao,horario_pico,programatica
+AER-SP-01,aeroporto,São Paulo,Aeroporto de Congonhas - sala de embarque,vertical 9:16,15,48000,executivos e viajantes a negócios,A/B,5.20,240,0.35,6h-9h e 17h-20h,sim
+AER-SP-02,aeroporto,São Paulo,Aeroporto de Congonhas - esteira de bagagem,vertical 9:16,15,49100,executivos e viajantes a negócios,A/B,5.20,240,0.35,6h-9h e 17h-20h,sim
+AER-SP-03,aeroporto,São Paulo,Aeroporto de Guarulhos T2 - embarque doméstico,vertical 9:16,15,39200,executivos e viajantes a negócios,A/B,5.05,240,0.35,6h-9h e 17h-20h,sim
+AER-SP-04,aeroporto,São Paulo,Aeroporto de Guarulhos T3 - embarque internacional,vertical 9:16,15,35500,executivos e viajantes a negócios,A/B,4.80,240,0.35,6h-9h e 17h-20h,sim
+AER-RJ-01,aeroporto,Rio de Janeiro,Aeroporto Santos Dumont - sala de embarque,vertical 9:16,15,52000,executivos e viajantes a negócios,A/B,5.10,240,0.35,6h-9h e 17h-20h,sim
+AER-RJ-02,aeroporto,Rio de Janeiro,Aeroporto Santos Dumont - desembarque,vertical 9:16,15,52900,executivos e viajantes a negócios,A/B,4.95,240,0.35,6h-9h e 17h-20h,sim
+AER-RJ-03,aeroporto,Rio de Janeiro,Aeroporto do Galeão - embarque,vertical 9:16,15,44700,executivos e viajantes a negócios,A/B,5.00,240,0.35,6h-9h e 17h-20h,sim
+AER-BH-01,aeroporto,Belo Horizonte,Aeroporto de Confins - embarque,vertical 9:16,15,53400,executivos e viajantes a negócios,A/B,4.40,240,0.35,6h-9h e 17h-20h,sim
+AER-DF-01,aeroporto,Brasília,Aeroporto de Brasília - embarque,vertical 9:16,15,27600,executivos e viajantes a negócios,A/B,4.00,240,0.35,6h-9h e 17h-20h,sim
+AER-CWB-01,aeroporto,Curitiba,Aeroporto Afonso Pena - embarque,vertical 9:16,15,30800,executivos e viajantes a negócios,A/B,4.30,240,0.35,6h-9h e 17h-20h,sim
+MET-SP-01,metro,São Paulo,Estação Sé - mezanino,horizontal 16:9,10,136400,trabalhadores e estudantes em deslocamento,B/C,0.95,360,0.20,6h-9h e 17h-19h,sim
+MET-SP-02,metro,São Paulo,Estação Paulista - corredor de integração,horizontal 16:9,10,130000,trabalhadores e estudantes em deslocamento,B/C,1.30,360,0.20,6h-9h e 17h-19h,sim
+MET-SP-03,metro,São Paulo,Estação Luz - plataforma,horizontal 16:9,10,119200,trabalhadores e estudantes em deslocamento,B/C,0.95,360,0.20,6h-9h e 17h-19h,sim
+MET-SP-04,metro,São Paulo,Estação Faria Lima - acesso principal,horizontal 16:9,10,62600,trabalhadores e estudantes em deslocamento,B/C,1.15,360,0.20,6h-9h e 17h-19h,sim
+MET-RJ-01,metro,Rio de Janeiro,Estação Carioca - mezanino,horizontal 16:9,10,125700,trabalhadores e estudantes em deslocamento,B/C,1.50,360,0.20,6h-9h e 17h-19h,sim
+MET-RJ-02,metro,Rio de Janeiro,Estação Botafogo - plataforma,horizontal 16:9,10,67800,trabalhadores e estudantes em deslocamento,B/C,1.00,360,0.20,6h-9h e 17h-19h,sim
+MET-RJ-03,metro,Rio de Janeiro,Estação Central do Brasil - acesso,horizontal 16:9,10,97000,trabalhadores e estudantes em deslocamento,B/C,1.05,360,0.20,6h-9h e 17h-19h,sim
+MET-BH-01,metro,Belo Horizonte,Estação Central - plataforma,horizontal 16:9,10,144800,trabalhadores e estudantes em deslocamento,B/C,1.35,360,0.20,6h-9h e 17h-19h,sim
+MET-DF-01,metro,Brasília,Estação Galeria - mezanino,horizontal 16:9,10,143000,trabalhadores e estudantes em deslocamento,B/C,1.15,360,0.20,6h-9h e 17h-19h,sim
+TER-SP-01,terminal,São Paulo,Terminal Rodoviário Tietê - saguão,horizontal 16:9,15,59000,viajantes intermunicipais e trabalhadores,C/D,0.65,300,0.30,5h-8h e 17h-20h,nao
+TER-SP-02,terminal,São Paulo,Terminal Pinheiros - plataforma de ônibus,horizontal 16:9,15,34800,viajantes intermunicipais e trabalhadores,C/D,0.95,300,0.30,5h-8h e 17h-20h,nao
+TER-RJ-01,terminal,Rio de Janeiro,Rodoviária Novo Rio - saguão,horizontal 16:9,15,27100,viajantes intermunicipais e trabalhadores,C/D,0.60,300,0.30,5h-8h e 17h-20h,nao
+TER-RJ-02,terminal,Rio de Janeiro,Terminal Alvorada - plataforma BRT,horizontal 16:9,15,36000,viajantes intermunicipais e trabalhadores,C/D,0.70,300,0.30,5h-8h e 17h-20h,nao
+TER-BH-01,terminal,Belo Horizonte,Rodoviária de Belo Horizonte - saguão,horizontal 16:9,15,54400,viajantes intermunicipais e trabalhadores,C/D,0.70,300,0.30,5h-8h e 17h-20h,nao
+TER-CWB-01,terminal,Curitiba,Terminal Boqueirão - plataforma,horizontal 16:9,15,56200,viajantes intermunicipais e trabalhadores,C/D,0.75,300,0.30,5h-8h e 17h-20h,nao
+PAR-SP-01,parque,São Paulo,Parque Ibirapuera - portão principal,painel LED,15,17200,famílias e praticantes de esporte e bem-estar,A/B/C,0.70,240,0.25,6h-9h e 16h-19h; fins de semana,nao
+PAR-SP-02,parque,São Paulo,Parque Ibirapuera - pista de corrida,painel LED,15,12900,famílias e praticantes de esporte e bem-estar,A/B/C,0.65,240,0.25,6h-9h e 16h-19h; fins de semana,nao
+PAR-SP-03,parque,São Paulo,Parque Villa-Lobos - entrada,painel LED,15,15600,famílias e praticantes de esporte e bem-estar,A/B/C,0.45,240,0.25,6h-9h e 16h-19h; fins de semana,nao
+PAR-RJ-01,parque,Rio de Janeiro,Aterro do Flamengo - ciclovia,painel LED,15,18100,famílias e praticantes de esporte e bem-estar,A/B/C,0.65,240,0.25,6h-9h e 16h-19h; fins de semana,nao
+PAR-RJ-02,parque,Rio de Janeiro,Lagoa Rodrigo de Freitas - quiosques,painel LED,15,24200,famílias e praticantes de esporte e bem-estar,A/B/C,0.70,240,0.25,6h-9h e 16h-19h; fins de semana,nao
+PAR-BH-01,parque,Belo Horizonte,Parque Municipal - entrada,painel LED,15,18900,famílias e praticantes de esporte e bem-estar,A/B/C,0.65,240,0.25,6h-9h e 16h-19h; fins de semana,nao
+PAR-DF-01,parque,Brasília,Parque da Cidade - pista de caminhada,painel LED,15,25000,famílias e praticantes de esporte e bem-estar,A/B/C,0.60,240,0.25,6h-9h e 16h-19h; fins de semana,nao
+PAR-CWB-01,parque,Curitiba,Parque Barigui - entrada,painel LED,15,22500,famílias e praticantes de esporte e bem-estar,A/B/C,0.65,240,0.25,6h-9h e 16h-19h; fins de semana,nao
+SHO-SP-01,shopping,São Paulo,Shopping Centro Norte (fictício) - praça de alimentação,vertical 9:16,15,19300,famílias e consumidores em compras,B/C,0.80,300,0.30,12h-14h e 18h-21h; fins de semana,sim
+SHO-SP-02,shopping,São Paulo,Shopping Zona Sul (fictício) - corredor central,vertical 9:16,15,43500,famílias e consumidores em compras,B/C,0.85,300,0.30,12h-14h e 18h-21h; fins de semana,sim
+SHO-SP-03,shopping,São Paulo,Shopping Leste Mall (fictício) - entrada,vertical 9:16,15,15000,famílias e consumidores em compras,B/C,0.75,300,0.30,12h-14h e 18h-21h; fins de semana,sim
+SHO-RJ-01,shopping,Rio de Janeiro,Shopping Barra Center (fictício) - praça de alimentação,vertical 9:16,15,24800,famílias e consumidores em compras,B/C,1.00,300,0.30,12h-14h e 18h-21h; fins de semana,sim
+SHO-RJ-02,shopping,Rio de Janeiro,Shopping Tijuca Plaza (fictício) - corredor,vertical 9:16,15,15700,famílias e consumidores em compras,B/C,1.30,300,0.30,12h-14h e 18h-21h; fins de semana,sim
+SHO-BH-01,shopping,Belo Horizonte,Shopping Savassi (fictício) - entrada,vertical 9:16,15,17300,famílias e consumidores em compras,B/C,0.85,300,0.30,12h-14h e 18h-21h; fins de semana,sim
+SHO-DF-01,shopping,Brasília,Shopping Asa Norte (fictício) - praça de alimentação,vertical 9:16,15,24600,famílias e consumidores em compras,B/C,1.25,300,0.30,12h-14h e 18h-21h; fins de semana,sim
+SHO-CWB-01,shopping,Curitiba,Shopping Batel (fictício) - corredor,vertical 9:16,15,42000,famílias e consumidores em compras,B/C,0.75,300,0.30,12h-14h e 18h-21h; fins de semana,sim
+VAR-SP-01,varejo,São Paulo,"Rede Mercado Bom (fictícia) - loja Mooca, caixas",vertical 9:16,10,3400,consumidores no ponto de venda,C/D,0.25,360,0.40,11h-13h e 17h-20h,sim
+VAR-SP-02,varejo,São Paulo,"Rede Mercado Bom (fictícia) - loja Lapa, entrada",vertical 9:16,10,2600,consumidores no ponto de venda,C/D,0.20,360,0.40,11h-13h e 17h-20h,nao
+VAR-RJ-01,varejo,Rio de Janeiro,"Rede Supermercado Carioca (fictícia) - loja Méier, caixas",vertical 9:16,10,7800,consumidores no ponto de venda,C/D,0.20,360,0.40,11h-13h e 17h-20h,sim
+VAR-RJ-02,varejo,Rio de Janeiro,Rede Farmácia Saúde Já (fictícia) - loja Copacabana,vertical 9:16,10,6400,consumidores no ponto de venda,C/D,0.30,360,0.40,11h-13h e 17h-20h,nao
+VAR-BH-01,varejo,Belo Horizonte,"Rede Mercado Mineiro (fictícia) - loja Centro, caixas",vertical 9:16,10,5900,consumidores no ponto de venda,C/D,0.20,360,0.40,11h-13h e 17h-20h,sim
+VAR-CWB-01,varejo,Curitiba,"Rede Mercado Sul (fictícia) - loja Batel, entrada",vertical 9:16,10,2800,consumidores no ponto de venda,C/D,0.30,360,0.40,11h-13h e 17h-20h,sim
+ALT-SP-01,alta_renda,São Paulo,Shopping Jardins Premium (fictício) - hall de grifes,vertical 9:16,15,10800,público de alto padrão e executivos C-level,A,2.40,180,0.40,11h-14h e 18h-21h,sim
+ALT-SP-02,alta_renda,São Paulo,Edifício corporativo Faria Lima (fictício) - lobby,vertical 9:16,15,7700,público de alto padrão e executivos C-level,A,1.90,180,0.40,11h-14h e 18h-21h,nao
+ALT-RJ-01,alta_renda,Rio de Janeiro,Shopping Leblon Premium (fictício) - hall de grifes,vertical 9:16,15,6700,público de alto padrão e executivos C-level,A,1.75,180,0.40,11h-14h e 18h-21h,sim
