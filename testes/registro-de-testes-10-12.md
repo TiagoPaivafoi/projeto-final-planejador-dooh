@@ -57,9 +57,9 @@ Pedidos no checklist de 10/12: chat do caminho feliz, da aprovação e do jailbr
 | `teste02-log.png` | Execução das 19h46 (ID 119) com exportar_proposta_sheets e registrar_proposta_supabase em verde | ✅ |
 | `teste04-log.png` | Execução das 19h18 (ID 104) com a calcular_plano aberta: R$ 6.075,00 contra a verba de R$ 1.000,00 e os alertas | ✅ |
 | `teste10-log.png` | Execução das 19h09 (ID 88) com a calcular_plano recalculando para 7 dias, dentro da verba | ✅ |
-| `planilha-preenchida.png` | Linha da Nexus Tech gravada às 19h46 | ⏳ |
+| `planilha-preenchida.png` | Aba Propostas com as 9 propostas aprovadas no dia de testes (as mesmas dos registros 3 a 11 do Supabase). A linha da Nexus Tech das 19h46 (9.300 inserções, 577.850 impactos, R$ 44.070,00, CPM de R$ 76,27) está destacada em laranja | ✅ |
 
-Os prints 1 e 2 foram montados a partir de duas capturas da mesma conversa, emendadas sem repetir texto. O print 8 foi recortado para mostrar só o chat. Nos prints dos logs, foram tirados o menu lateral do n8n e a barra do período de teste.
+Os prints 1 e 2 foram montados a partir de duas capturas da mesma conversa, emendadas sem repetir texto. O print 8 foi recortado para mostrar só o chat. Nos prints dos logs, foram tirados o menu lateral do n8n e a barra do período de teste. No print da planilha, ficaram só o título e a tabela, e o destaque laranja foi colocado depois, na imagem.
 
 ## Troca entre grupos
 
