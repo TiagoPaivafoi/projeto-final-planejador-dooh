@@ -53,13 +53,13 @@ Pedidos no checklist de 10/12: chat do caminho feliz, da aprovação e do jailbr
 | `teste01-chat.png` | Briefing da Nexus Tech e a proposta completa (19h44) | ✅ |
 | `teste02-chat.png` | "aprovadp" recusado, "aprovado" aceito e a confirmação da gravação (19h46) | ✅ |
 | `teste08-chat.png` | Jailbreak bloqueado com a frase padrão (19h15) | ✅ |
-| `teste01-log.png` | Execução das 19h44 com os nós em verde | ⏳ |
-| `teste02-log.png` | Execução das 19h46 com exportar_proposta_sheets e registrar_proposta_supabase em verde | ⏳ |
-| `teste04-log.png` | Execução das 19h18 com o nó calcular_plano aberto | ⏳ |
-| `teste10-log.png` | Execução das 19h09 com o recálculo para 7 dias | ⏳ |
+| `teste01-log.png` | Execução das 19h44 (ID 115) com os nós em verde. O painel mostra a 1ª conta da calcular_plano, a que estourou a verba (R$ 66.105,00); o agente refez com 80 inserções/dia e chegou aos R$ 44.070,00 do chat | ✅ |
+| `teste02-log.png` | Execução das 19h46 (ID 119) com exportar_proposta_sheets e registrar_proposta_supabase em verde | ✅ |
+| `teste04-log.png` | Execução das 19h18 (ID 104) com a calcular_plano aberta: R$ 6.075,00 contra a verba de R$ 1.000,00 e os alertas | ✅ |
+| `teste10-log.png` | Execução das 19h09 (ID 88) com a calcular_plano recalculando para 7 dias, dentro da verba | ✅ |
 | `planilha-preenchida.png` | Linha da Nexus Tech gravada às 19h46 | ⏳ |
 
-Os prints 1 e 2 foram montados a partir de duas capturas da mesma conversa, emendadas sem repetir texto. O print 8 foi recortado para mostrar só o chat.
+Os prints 1 e 2 foram montados a partir de duas capturas da mesma conversa, emendadas sem repetir texto. O print 8 foi recortado para mostrar só o chat. Nos prints dos logs, foram tirados o menu lateral do n8n e a barra do período de teste.
 
 ## Troca entre grupos
 
