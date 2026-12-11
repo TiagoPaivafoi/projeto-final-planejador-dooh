@@ -1,11 +1,35 @@
 # Projeto final – Planejador de propostas DOOH com agente de IA
 
+> **Versão final congelada em 11/12.** O agente publicado no n8n como "Versão final 11/12" (prompt v3.3) é o mesmo das 3 propostas oficiais e da banca. Depois dela, ninguém altera fluxo, prompt, ferramentas nem inventário.
+
 Bootcamp **Martech e IA** (SoulCode / NEOOH) · **Grupo 2**: Flávio, Janaína, Tiago e Rosilene
 Tema sorteado: **Tema 1 – Planejador de propostas DOOH** (área: venda de mídia; técnica principal: RAG + Skills)
 
 ## Em uma frase
 
 Um agente de IA que recebe o briefing do anunciante pelo chat, consulta o inventário de telas, calcula impactos e custo com precisão e devolve, em menos de 5 minutos, uma proposta DOOH com circuitos recomendados e a justificativa de cada escolha. A proposta passa por revisão humana antes de ir para o cliente.
+
+## Critérios de sucesso (medidos em 11/12)
+
+| Critério | Meta | Resultado nas 3 propostas oficiais |
+|---|---|---|
+| Custos sem erro (chat = `calcular_plano` = planilha = Supabase = Colab) | 3 de 3, zero erro | **3 de 3** |
+| Verba e praça respeitadas | 100% | **100%** |
+| Proposta em menos de 5 minutos | Menos de 5 min em cada | **13 a 28 segundos** do briefing ao rascunho |
+
+Medição completa em [`testes/criterio-de-sucesso-11-12.md`](testes/criterio-de-sucesso-11-12.md) e conta refeita em Python em [`colab/conferencia-calculos.ipynb`](colab/conferencia-calculos.ipynb).
+
+## As 3 propostas oficiais
+
+| Proposta | Praças e telas | Custo / verba | Impactos estimados | CPM | Registro no Supabase |
+|---|---|---|---|---|---|
+| Alto padrão · Maison Aurum | SP e RJ · 2 telas de shopping premium | R$ 2.490,00 / R$ 8.000,00 | 23.333 | R$ 106,72 | 12 |
+| Varejo · SaborReal | SP · 4 telas de metrô e 2 de varejo | R$ 4.032,00 / R$ 20.000,00 | 214.760 | R$ 18,77 | 13 |
+| B2B · Nexus Tech | SP e RJ · 4 aeroportos e 1 prédio corporativo (com aviso de que o RJ não tem prédio corporativo) | R$ 20.115,00 / R$ 50.000,00 | 280.525 | R$ 71,70 | 14 |
+
+Os briefings exatos estão em [`dados/briefings-oficiais.md`](dados/briefings-oficiais.md).
+
+> **Sobre os registros de teste:** os IDs 3 a 11 da tabela `dooh_propostas` no Supabase são as propostas do dia de testes (10/12). As propostas oficiais começam no ID 12. Na planilha do plano, as linhas de teste foram movidas para a aba "Testes 10-12", e a aba "Propostas" guarda só as oficiais.
 
 ## Empresa de exemplo (dados fictícios)
 
@@ -15,7 +39,7 @@ Exibidora de mídia exterior digital com telas em aeroportos, parques, metrô, t
 
 | Função | Ferramenta |
 |---|---|
-| Modelo de IA | Google Gemini |
+| Modelo de IA | Google Gemini 2.5 Flash |
 | Orquestração do agente | n8n (nó AI Agent com memória) |
 | Inventário de telas e propostas | Supabase |
 | Guia de ambientes e cases (RAG) | Supabase pgvector + Embeddings Gemini |
@@ -31,12 +55,13 @@ Exibidora de mídia exterior digital com telas em aeroportos, parques, metrô, t
 | `docs/02-cronograma-e-entregas.md` | Datas do Módulo 5, entregáveis e checklist do grupo |
 | `docs/03-aulas-do-modulo-4-aplicadas.md` | O que cada aula do Módulo 4 traz para o nosso agente |
 | `docs/04-como-o-grupo-colabora.md` | Colaboradores, como subir arquivos pelo site e rodízio de quem sobe cada entrega |
-| `n8n/` | Fluxos exportados do n8n (JSON): o agente, a `calcular_plano` e a criação da planilha do plano – atualizados em 10/12 |
-| `dados/` | Inventário simulado de 50 telas, guia de ambientes e cases (RAG) e script das tabelas do Supabase |
-| `prompts/` | Prompt de sistema: v3 (08/12), v3.1 do MVP (09/12) e v3.2 (10/12, a versão em uso) |
-| `testes/` | Tabela de testes com 12 cenários, registro do dia de testes e prints – entrega de 10/12 |
-| `colab/` | Notebook que confere os cálculos |
-| `apresentacao/` | Roteiro dos 14 slides e link do vídeo da demo |
+| `docs/05-versao-final.md` | O que mudou da primeira versão para a final (base do slide de Otimização) e limitações conhecidas |
+| `n8n/` | Os 4 fluxos da versão final exportados do n8n (JSON, sem chaves): o agente, a `calcular_plano`, a criação da planilha do plano e a carga do guia no RAG |
+| `dados/` | Inventário simulado de 50 telas, guia de ambientes e cases (RAG), script das tabelas do Supabase e os 3 briefings oficiais |
+| `prompts/` | Prompt de sistema: v3 (08/12), v3.1 do MVP (09/12), v3.2 (10/12) e **`prompt-sistema-final.md` (v3.3, congelado em 11/12)** |
+| `testes/` | Tabela com 12 cenários e registro do dia de testes (10/12), medição dos critérios de sucesso (11/12) e prints de cada dia |
+| `colab/` | Notebook que refaz em Python as contas das 3 propostas oficiais |
+| `apresentacao/` | Slides e vídeo da demo (entrega de 14/12) |
 
 ## Links do projeto
 
@@ -50,7 +75,7 @@ Exibidora de mídia exterior digital com telas em aeroportos, parques, metrô, t
 - [x] Prompt de sistema e base de conhecimento (08/12)
 - [x] Checkpoint 2 – MVP ponta a ponta (09/12)
 - [x] Tabela de testes (10/12) – 12 cenários em `testes/`, enviado pela Rosilene
-- [ ] Versão final congelada (11/12)
+- [x] Versão final congelada e critérios de sucesso medidos (11/12) – enviado pelo Tiago
 - [ ] Documento, slides e vídeo da demo (14/12)
 - [ ] Apresentação (16/12)
 
