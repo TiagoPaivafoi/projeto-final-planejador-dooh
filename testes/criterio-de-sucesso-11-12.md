@@ -54,5 +54,6 @@ Prints em [`evidencias-11-12/`](evidencias-11-12/):
 - `proposta1-maison-aurum-chat-rascunho.png`, `proposta2-saborreal-chat-rascunho.png`, `proposta3-nexus-tech-chat-rascunho.png` – briefing e proposta de cada conversa
 - `proposta1-maison-aurum-chat-aprovado.png`, `proposta2-saborreal-chat-aprovado.png`, `proposta3-nexus-tech-chat-aprovado.png` – APROVADO e confirmação do registro
 - `proposta1-maison-aurum-log-calcular-plano.png`, `proposta2-saborreal-log-calcular-plano.png`, `proposta3-nexus-tech-log-calcular-plano.png` – entrada e saída da `calcular_plano` com `valido: true`
+- `planilha-propostas-oficiais.png` – aba Propostas da planilha do plano com as 3 linhas oficiais (19:39, 19:41 e 19:41), e a aba Testes 10-12 ao lado
 
 Os prints do chat foram tirados da tela de execuções do n8n (painel Chat de cada execução), que guarda a conversa de cada proposta. As propostas longas aparecem em uma imagem só, montada com a rolagem do painel.
