@@ -29,7 +29,7 @@ Medição completa em [`testes/criterio-de-sucesso-11-12.md`](testes/criterio-de
 
 Os briefings exatos estão em [`dados/briefings-oficiais.md`](dados/briefings-oficiais.md).
 
-> **Sobre os registros de teste:** os IDs 3 a 11 da tabela `dooh_propostas` no Supabase são as propostas do dia de testes (10/12). As propostas oficiais começam no ID 12. Na planilha do plano, as linhas de teste foram movidas para a aba "Testes 10-12", e a aba "Propostas" guarda só as oficiais.
+> **Sobre os registros de teste:** os IDs 3 a 11 da tabela `dooh_propostas` no Supabase são as propostas do dia de testes (10/12). As propostas oficiais são os IDs 12, 13 e 14. O ID 15 (Nexus Tech, 11/12 às 22:46) e a 4ª linha da aba "Propostas" são da gravação do vídeo da demo. Na planilha do plano, as linhas de teste foram movidas para a aba "Testes 10-12".
 
 ## Empresa de exemplo (dados fictícios)
 
@@ -61,12 +61,13 @@ Exibidora de mídia exterior digital com telas em aeroportos, parques, metrô, t
 | `prompts/` | Prompt de sistema: v3 (08/12), v3.1 do MVP (09/12), v3.2 (10/12) e **`prompt-sistema-final.md` (v3.3, congelado em 11/12)** |
 | `testes/` | Tabela com 12 cenários e registro do dia de testes (10/12), medição dos critérios de sucesso (11/12) e prints de cada dia |
 | `colab/` | Notebook que refaz em Python as contas das 3 propostas oficiais |
-| `apresentacao/` | Slides e vídeo da demo (entrega de 14/12) |
+| `apresentacao/` | Slides e [vídeo da demo](apresentacao/demo-fluxo-ponta-a-ponta.mp4) (fluxo ponta a ponta, 1 min 34 s, sem áudio) |
 
 ## Links do projeto
 
 - Planilha do plano (propostas aprovadas): https://docs.google.com/spreadsheets/d/1pibbTzs2T6feFlP6BMdNz8r5DNSSmvmtKZha0JVbeTg/edit
 - Chat do agente (público, para testes): https://tiagopaiva93.app.n8n.cloud/webhook/838eaef8-b8b5-456d-b025-d2bbc25b3dfe/chat
+- Vídeo da demo do fluxo, do briefing ao registro gravado: [`apresentacao/demo-fluxo-ponta-a-ponta.mp4`](apresentacao/demo-fluxo-ponta-a-ponta.mp4)
 
 ## Status
 
