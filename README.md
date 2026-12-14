@@ -76,7 +76,7 @@ Exibidora de mídia exterior digital com telas em aeroportos, parques, metrô, t
 - [x] Checkpoint 2 – MVP ponta a ponta (09/12)
 - [x] Tabela de testes (10/12) – 12 cenários em `testes/`, enviado pela Rosilene
 - [x] Versão final congelada e critérios de sucesso medidos (11/12) – enviado pelo Tiago
-- [ ] Documento, slides e vídeo da demo (14/12)
+- [x] Documento, slides e vídeo da demo (14/12)
 - [ ] Apresentação (16/12)
 
 > Credenciais (chaves do Gemini, Supabase, Google) **nunca** entram neste repositório. Ao exportar um fluxo do n8n, confira se o JSON não traz chave nenhuma antes de subir.
